@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>html level 3</title>
+</head>
+
+<body>
+    <!-- Qs1 create table -->
+    <div>
+        <table border="black">
+            <caption>Student information</caption>
+            <thead>
+                <tr>
+                    <th rowspan="6">Info</th>
+                    <th rowspan="2">Name</th>
+                    <th colspan="2">address</th>
+                </tr>
+                <tr>
+                    <th>City</th>
+                    <th>House</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>A</td>
+                    <td>Delhi</td>
+                    <td>1</td>
+                </tr>
+                <tr>
+                    <td>B</td>
+                    <td>Mumbai</td>
+                    <td>2</td>
+                </tr>
+                <tr>
+                    <td>C</td>
+                    <td>Kolkala</td>
+                    <td>3</td>
+                </tr>
+                <tr>
+                    <td>D</td>
+                    <td>Pane</td>
+                    <td>4</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+    <br>
+    <hr>
+    <br>
+
+    <!-- Qs2. Recreate the following form using HTML  -->
+    <div>
+        <form action="/action">
+            <div>
+                <label for="name">Name:</label>
+                <input type="text" name="name">
+            </div>
+            <br>
+
+            <div>
+                <label for="gen">Sex:</label>
+                <input type="radio" name="gen">Male
+                <input type="radio" name="gen">Female
+            </div>
+            <br>
+
+            <div>
+                <label for="country">Country:</label>
+                    <select name="coun" id="">
+                        <option >Select an Option</option>
+                        <option value="Ind">India</option>
+                         <option value="Ind">uk</option>
+                          <option value="Ind">america</option>
+                    </select>
+            </div>
+            <br>
+            
+            <div>
+                <label for="add">address:</label>
+                <textarea name="add" id="address" rows="3"></textarea>
+            </div>
+            <br>
+
+            <div>
+                <input type="checkbox" name="agree"> Subscribe?
+            </div>
+            <br>
+
+            <button value="submit"> Submit </button>
+        </form>
+    </div>
+
+    <br>
+    <hr>
+    <br>
+
+    <!-- Qs3. Recreate the following form using HTML  -->
+     <h2>Feedback Form</h2>
+     <form action="/select">
+     <div>
+        <label for="name">Name:</label>
+        <input type="text" name="name" placeholder="Write your name">
+     </div>
+     <br>
+
+     <div>
+         <label for="email">Email:</label>
+        <input type="email" name="email" placeholder="Write your email">
+     </div>
+     <br>
+
+     <div>
+        <label for="mes">Message:</label><br>
+        <textarea name="mes" id="message" rows="3"></textarea>
+     </div>
+     <br>
+
+   <div>
+    <label for="rate">Rate us our of 5:</label><br>
+    <input type="radio" name="rate" value="no">1<br>
+    <input type="radio" name="rate" value="no">2<br>
+    <input type="radio" name="rate" value="no">3<br>
+    <input type="radio" name="rate" value="no">4<br>
+    <input type="radio" name="rate" value="no">5<br>
+    </div>
+    <br>
+
+    <button value="submit">Send yout message!</button>
+
+    </form>
+</body>
+
+</html>

@@ -1,0 +1,38 @@
+div{
+    height: 100px;
+}
+
+#title{
+    padding: 10px;
+    color: #ee00ff;
+}
+
+.main{
+    border: 3px solid #ee00ff;
+    padding: 15px 5px ;
+    font-size: 20px;
+    margin: 20px;
+    border-radius: 10px;
+}
+
+.first{
+    background-color: #e0aee3;
+}
+
+.second{
+    background-color: #d109db;
+}
+
+button{
+    width: 120px;
+    padding: 5px;
+    margin-left: 25px;
+    font-size: 15px;
+}
+
+button:hover{
+    cursor: pointer;
+    background-color:#ee00ff; 
+    color: white;
+    border: none;
+}
