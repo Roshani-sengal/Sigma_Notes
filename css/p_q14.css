@@ -1,0 +1,33 @@
+h2{
+    color: rgb(237, 94, 32);
+}
+
+#pot{
+    display: flex;
+    justify-content:space-evenly;
+
+}
+
+.card{
+    width: 400px;
+   
+    border: 3px solid black;
+    border-radius: 10px;
+    padding: 10px;
+
+}
+
+img{
+   width: 100%;
+  
+    border-radius: 10px;
+
+}
+
+@media(max-width:375px){
+    #pot{
+        flex-wrap: wrap;
+        gap:10px;
+    }
+
+}
